@@ -9,3 +9,4 @@ function changemodel(obj){
 }
 changemodel(car)
 console.log(car.model);
+
